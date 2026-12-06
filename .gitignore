@@ -1,0 +1,18 @@
+# build output
+dist/
+*.exe
+*.pdb
+*.log
+
+# Visual Studio
+.vs/
+bin/
+obj/
+*.user
+*.suo
+
+# OS junk
+Thumbs.db
+desktop.ini
+
+test/
