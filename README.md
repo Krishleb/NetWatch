@@ -15,7 +15,7 @@
   <img alt=".NET" src="https://img.shields.io/badge/.NET-Framework%204.x-512BD4?logo=dotnet&logoColor=white">
   <img alt="C#" src="https://img.shields.io/badge/C%23-WinForms-239120?logo=csharp&logoColor=white">
   <img alt="License" src="https://img.shields.io/badge/license-MIT-3DA639?logo=opensourceinitiative&logoColor=white">
-  <img alt="Version" src="https://img.shields.io/badge/version-2.0.0-D92735">
+  <img alt="Version" src="https://img.shields.io/badge/version-2.0.1-D92735">
   <a href="https://github.com/Krishleb/NetWatch/releases/latest"><img alt="Download" src="https://img.shields.io/badge/download-latest-D92735"></a>
 </p>
 
